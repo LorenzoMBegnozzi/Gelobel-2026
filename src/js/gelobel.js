@@ -387,22 +387,3 @@
       });
     });
 
-    function toggleZapMenu() {
-      const menu = document.getElementById('floatZapMenu');
-      const btn = document.getElementById('floatZapBtn');
-      if (!menu || !btn) return;
-
-      const open = menu.classList.toggle('open');
-      btn.classList.toggle('open', open);
-    }
-
-    document.addEventListener('click', function (e) {
-      const wrap = document.getElementById('floatZap');
-      const menu = document.getElementById('floatZapMenu');
-      const btn = document.getElementById('floatZapBtn');
-
-      if (wrap && menu && btn && !wrap.contains(e.target)) {
-        menu.classList.remove('open');
-        btn.classList.remove('open');
-      }
-    });

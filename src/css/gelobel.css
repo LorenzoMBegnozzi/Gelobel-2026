@@ -1,4 +1,36 @@
     @font-face {
+      font-family: 'Neris';
+      src: url('../fonts/Neris-Light.woff2') format('woff2');
+      font-weight: 100 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Neris';
+      src: url('../fonts/Neris-SemiBold.woff2') format('woff2');
+      font-weight: 500 600;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Neris';
+      src: url('../fonts/Neris-Black.woff2') format('woff2');
+      font-weight: 700 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Lobster';
+      src: url('../fonts/Lobster-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
       font-family: 'Adam Script';
       src: url('../fonts/RTL-AdamScript-Regular.woff2') format('woff2');
       font-weight: normal;
@@ -7,7 +39,7 @@
     }
 
     .lobster-regular {
-      font-family: "Lobster", sans-serif;
+      font-family: var(--font-title);
       font-weight: 400;
       font-style: normal;
     }
@@ -25,8 +57,8 @@
       --red-dark: #6B1E1E;
       --wood: #3D2B1F;
       --text-muted: rgba(245, 239, 224, 0.55);
-      --font-body: 'Poppins', sans-serif;
-      --font-title: 'Numero 39', 'Poppins', sans-serif;
+      --font-body: 'Neris', sans-serif;
+      --font-title: 'Lobster', cursive;
     }
 
     @font-face {
@@ -438,7 +470,7 @@
       text-transform: uppercase;
       cursor: pointer;
       transition: all 0.3s;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
     }
 
     .nav-cta:hover {
@@ -479,7 +511,7 @@
     .hero-bg {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(13, 12, 10, 0.3) 0%, rgba(13, 12, 10, 0.6) 50%, rgba(13, 12, 10, 0.9) 100%), radial-gradient(ellipse at 30% 60%, rgba(200, 146, 42, 0.08) 0%, transparent 60%), url('../img-gelobel/picanha-hero.jpg') center/cover no-repeat;
+      background: linear-gradient(180deg, rgba(13, 12, 10, 0.3) 0%, rgba(13, 12, 10, 0.6) 50%, rgba(13, 12, 10, 0.9) 100%), radial-gradient(ellipse at 30% 60%, rgba(200, 146, 42, 0.08) 0%, transparent 60%), url('../img-gelobel/cardapio/costela.jpg') center 60%/cover no-repeat;
       transform: scale(1.08);
       animation: heroZoom 12s ease-in-out infinite alternate;
       will-change: transform;
@@ -566,16 +598,16 @@
 
     .hero-occasion {
       font-family: var(--font-title);
-      font-weight: 300;
+      font-weight: 400;
       font-size: clamp(32px, 5vw, 58px);
-      letter-spacing: 5px;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.85);
-      margin-bottom: 16px;
+      letter-spacing: normal;
+      text-transform: none;
+      color: rgba(255,255,255,0.92);
+      margin-bottom: 4px;
     }
 
     .hero-title {
-      font-family: 'Lobster', cursive;
+      font-family: var(--font-title);
       font-size: clamp(40px, 6vw, 72px);
       font-weight: 400;
       color: var(--gold);
@@ -949,7 +981,7 @@
       margin-top: 20px;
       font-size: 17px;
       color: var(--text-muted);
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-body);
       font-style: italic;
       line-height: 1.8;
     }
@@ -983,7 +1015,7 @@
     }
 
     .vtl-date {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-title);
       font-size: 14px;
       color: var(--text-muted);
       transition: color 0.3s;
@@ -1266,7 +1298,7 @@
 
     .vtl-big {
       display: block;
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-title);
       font-size: 38px;
       font-weight: 700;
       color: var(--gold);
@@ -1380,7 +1412,7 @@
       margin-top: 20px;
       font-size: 16px;
       color: var(--text-muted);
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-body);
     }
 
     .cardapio-notice {
@@ -1512,7 +1544,7 @@
       text-transform: uppercase;
       padding: 14px 28px;
       cursor: pointer;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       position: relative;
       transition: all 0.3s;
     }
@@ -1598,7 +1630,7 @@
     }
 
     .menu-card-name {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-title);
       font-size: 20px;
       font-weight: 600;
       color: var(--cream);
@@ -1708,7 +1740,7 @@
       margin-top: 20px;
       font-size: 18px;
       color: var(--text-muted);
-      font-family: 'Cormorant Garamond', serif;
+      font-family: var(--font-body);
       font-style: italic;
     }
 
@@ -1803,17 +1835,17 @@
     }
 
     .g4 {
-      grid-column: span 4;
-      height: 320px;
+      grid-column: span 5;
+      height: 248px;
     }
 
     .g5 {
-      grid-column: span 4;
+      grid-column: span 6;
       height: 320px;
     }
 
     .g6 {
-      grid-column: span 4;
+      grid-column: span 6;
       height: 320px;
     }
 
@@ -2066,12 +2098,194 @@
       text-transform: uppercase;
       text-decoration: none;
       transition: all 0.3s;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
     }
 
     .unit-btn:hover {
       background: var(--gold);
       color: var(--charcoal);
+    }
+
+    .kids-destaque {
+      margin: 0 0 40px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      align-items: center;
+      border: 1px solid rgba(200, 146, 42, 0.25);
+      background: rgba(200, 146, 42, 0.05);
+    }
+
+    .kids-destaque img {
+      width: 100%;
+      height: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .kids-destaque-text {
+      padding: 32px 40px;
+    }
+
+    .kids-destaque-text h3 {
+      font-family: var(--font-title);
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: 12px;
+    }
+
+    .kids-destaque-text p {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 768px) {
+      .kids-destaque {
+        grid-template-columns: 1fr;
+        margin: 0 0 32px;
+      }
+
+      .kids-destaque img {
+        max-height: 260px;
+      }
+
+      .kids-destaque-text {
+        padding: 24px 20px;
+      }
+    }
+
+    .sobre-destaques {
+      list-style: none;
+      margin: 32px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .sobre-destaques li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--cream-dark);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .sobre-destaques li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    .sobre-destaques strong {
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .eventos-cta {
+      max-width: 1200px;
+      margin: 64px auto 0;
+      padding: 40px 48px;
+      border: 1px solid rgba(200, 146, 42, 0.25);
+      background: rgba(200, 146, 42, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .eventos-cta-text h3 {
+      font-family: var(--font-title);
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--cream);
+      margin: 10px 0 8px;
+    }
+
+    .eventos-cta-text p {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.6;
+      max-width: 460px;
+    }
+
+    .eventos-cta-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .eventos-cta-btns a {
+      text-align: center;
+      padding: 15px 32px;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 640px) {
+      .eventos-cta {
+        margin: 40px 16px 0;
+        padding: 28px 20px;
+      }
+
+      .eventos-cta-btns {
+        width: 100%;
+      }
+
+      .eventos-cta-btns a {
+        min-height: 48px;
+        padding: 15px 16px;
+      }
+    }
+
+    .unit-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .unit-actions .unit-btn-cardapio {
+      margin-bottom: 0;
+    }
+
+    .unit-btn-zap {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--charcoal);
+      font-weight: 600;
+    }
+
+    .unit-btn-zap:hover {
+      filter: brightness(1.1);
+    }
+
+    .unit-btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .unit-btn-row .unit-btn {
+      letter-spacing: 1px;
+      padding: 12px 6px;
+    }
+
+    .unit-address {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: rgba(200, 146, 42, 0.4);
+      text-underline-offset: 3px;
+      line-height: 1.5;
+    }
+
+    .unit-address:hover {
+      color: var(--gold);
     }
 
     /* NOTÍCIAS */
@@ -2235,15 +2449,24 @@
 
     .footer-top {
       max-width: 1200px; margin: 0 auto;
-      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 30px;
+      display: flex; justify-content: space-between; align-items: center; gap: 48px;
       margin-bottom: 28px;
     }
+    /* logo ao lado do texto e das redes: o rodapé fica baixo, com as três partes na mesma altura */
+    .footer-brand {
+      display: grid; grid-template-columns: 168px minmax(0, 300px); column-gap: 32px; align-items: center;
+    }
+    .footer-brand .logo-wrap { grid-row: span 2; }
+    .footer-brand .footer-social { margin-top: 12px; }
+    .footer-top > .footer-col { flex-shrink: 0; }
+    /* marca à esquerda, menu no meio, trabalhe conosco encostado à direita */
 
     .footer-tagline { font-size: 0.65rem; letter-spacing: 2px; color: var(--gold); margin-bottom: 16px; font-style: italic; font-family: var(--font-body); }
     .footer-p { font-size: 0.8125rem; color: var(--text-muted); line-height: 1.6; max-width: 320px; }
 
     .footer-col h4 { font-size: 0.625rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    /* menu do rodapé numa linha só (quebra no celular se não couber) */
+    .footer-col ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; }
     .footer-col ul li a { font-size: 0.8125rem; color: var(--text-muted); text-decoration: none; transition: color 0.3s; }
     .footer-col ul li a:hover { color: var(--gold); }
     .footer-col .contact p { font-size: 0.8125rem; color: var(--text-muted); line-height: 1.6; }
@@ -2393,9 +2616,10 @@
         grid-template-columns: repeat(3, 1fr);
       }
 
+      /* tablet: marca numa linha, menu e trabalhe conosco embaixo */
       .footer-top {
-        grid-template-columns: 1.4fr 1fr 1fr;
-        gap: 24px;
+        flex-wrap: wrap;
+        gap: 28px 48px;
       }
 
       .gallery-grid {
@@ -2415,6 +2639,7 @@
       .g5,
       .g6 {
         grid-column: span 1;
+        grid-row: auto;
         height: 200px;
       }
     }
@@ -2525,9 +2750,13 @@
       }
 
       .footer-top {
-        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: flex-start;
         gap: 40px;
       }
+
+      .footer-brand { display: block; }
+      .footer-brand .logo-wrap { margin-bottom: 16px; }
 
       footer {
         padding: 28px 20px 14px;
@@ -2853,7 +3082,7 @@
       gap: 10px;
       padding: 14px 16px;
       background: #25D366;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       font-size: 12px;
       font-weight: 500;
       letter-spacing: 0.5px;
@@ -2888,7 +3117,7 @@
     }
 
     .float-zap-unit-city {
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       font-size: 11px;
       letter-spacing: 1.5px;
       text-transform: uppercase;
@@ -2904,7 +3133,7 @@
       cursor: pointer;
       padding: 13px 18px 13px 13px;
       border-radius: 50px;
-      font-family: 'Poppins', sans-serif;
+      font-family: var(--font-body);
       font-size: 13px;
       font-weight: 500;
       color: #fff;
@@ -2974,4 +3203,22 @@
       .float-zap-btn {
         padding: 13px;
       }
+    }
+
+
+    /* Lobster é script: sem espaçamento entre letras nem caixa alta */
+    .section-title,
+    .hero-title,
+    .hero-subtitle,
+    .unit-name,
+    .vtl-title,
+    .vtl-sub-title,
+    .cardapio-unit-name,
+    .drink-cat-title,
+    .noticia-title,
+    .kids-destaque-text h3,
+    .eventos-cta-text h3,
+    .menu-card-name {
+      letter-spacing: normal;
+      text-transform: none;
     }
