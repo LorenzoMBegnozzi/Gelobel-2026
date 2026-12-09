@@ -364,6 +364,7 @@
       <button class="cat-tab" onclick="showPanel('entradas',this)">Entradas e Frios</button>
       <button class="cat-tab" onclick="showPanel('porcoes',this)">Porções Quentes</button>
       <button class="cat-tab" onclick="showPanel('executivos',this)">Pratos Executivos</button>
+      <button class="cat-tab" onclick="showPanel('kids',this)">Kids</button>
       <button class="cat-tab" onclick="showPanel('doces',this)">Sobremesas</button>
       <button class="cat-tab" onclick="showPanel('bebidas',this)">Bebidas</button>
     </div>
@@ -776,6 +777,47 @@
       </div>
     </div>
 
+    <!-- KIDS -->
+    <div class="menu-panel" id="panel-kids">
+      <div class="kids-destaque">
+        <img src="../img-gelobel/cardapio/combo-kids.jpg" alt="Prato kids de contrafilé com arroz, batata smile, salada e feijão, ao lado dos copos Gelobel Kids" loading="lazy">
+        <div class="kids-destaque-text">
+          <span class="menu-card-tag">Kids</span>
+          <h3>Pratos pensados para os pequenos</h3>
+          <p>Porções do tamanho certo, servidas no prato e no copo Gelobel Kids. Play Kids nas unidades (exceto na Estação).</p>
+        </div>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card-placeholder" style="background:url('../img-gelobel/cardapio/nuggets-kids.jpg') center/cover;height:260px;">
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-body">
+              <div class="menu-card-tag">Kids</div>
+              <div class="menu-card-name">Nuggets Kids</div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-placeholder" style="background:url('../img-gelobel/cardapio/contrafile-kids.jpg') center/cover;height:260px;">
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-body">
+              <div class="menu-card-tag">Kids</div>
+              <div class="menu-card-name">Contrafilé Kids</div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-placeholder" style="background:url('../img-gelobel/cardapio/file-frango-kids.jpg') center/cover;height:260px;">
+            <div class="menu-card-overlay"></div>
+            <div class="menu-card-body">
+              <div class="menu-card-tag">Kids</div>
+              <div class="menu-card-name">Filé de Frango Kids</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- BEBIDAS -->
     <div class="menu-panel" id="panel-bebidas" style="max-width:1100px;margin:0 auto;">
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:44px;">
@@ -1050,7 +1092,7 @@
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path d="M12 21C12 21 5 13.5 5 8a7 7 0 0 1 14 0c0 5.5-7 13-7 13z" />
                   <circle cx="12" cy="8" r="2.5" />
-                </svg></span><a class="unit-address" href="https://www.google.com/maps/place/?q=place_id:ChIJY1og8khD65QRM5xxAFug7jY" target="_blank" rel="noopener">R. Caracas, 80 – Santa Rosa, Londrina – PR, 86050-070</a></div>
+                </svg></span><a class="unit-address" href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20R.%20Caracas%2C%2080%2C%20Santa%20Rosa%2C%20Londrina%2C%20PR%2C%2086050-070&amp;query_place_id=ChIJY1og8khD65QRM5xxAFug7jY" target="_blank" rel="noopener">R. Caracas, 80 – Santa Rosa, Londrina – PR, 86050-070</a></div>
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path
                     d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
@@ -1070,7 +1112,7 @@
             <a href="https://wa.me/554333252942" target="_blank" rel="noopener" class="unit-btn unit-btn-zap">Chamar no WhatsApp ↗</a>
             <a href="https://www.flipsnack.com/B69E695569B/carda-pio-rua-online" target="_blank" rel="noopener" class="unit-btn unit-btn-cardapio">Ver Cardápio ↗</a>
             <div class="unit-btn-row">
-              <a href="https://www.google.com/maps/place/?q=place_id:ChIJY1og8khD65QRM5xxAFug7jY" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20R.%20Caracas%2C%2080%2C%20Santa%20Rosa%2C%20Londrina%2C%20PR%2C%2086050-070&amp;query_place_id=ChIJY1og8khD65QRM5xxAFug7jY" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
               <a href="https://search.google.com/local/writereview?placeid=ChIJY1og8khD65QRM5xxAFug7jY" target="_blank" rel="noopener" class="unit-btn">Avaliar no Google ↗</a>
             </div>
           </div>
@@ -1088,7 +1130,7 @@
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path d="M12 21C12 21 5 13.5 5 8a7 7 0 0 1 14 0c0 5.5-7 13-7 13z" />
                   <circle cx="12" cy="8" r="2.5" />
-                </svg></span><a class="unit-address" href="https://www.google.com/maps/place/?q=place_id:ChIJ1-3Ha8lc65QRqB7Dh0HZ9mk" target="_blank" rel="noopener">Catuaí Shopping – Rod. Celso Garcia Cid, 5600 – Terra Bonita, Londrina – PR, 86050-140</a></div>
+                </svg></span><a class="unit-address" href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Catua%C3%AD%20Shopping%2C%20Rod.%20Celso%20Garcia%20Cid%2C%205600%2C%20Terra%20Bonita%2C%20Londrina%2C%20PR%2C%2086050-140&amp;query_place_id=ChIJ1-3Ha8lc65QRqB7Dh0HZ9mk" target="_blank" rel="noopener">Catuaí Shopping – Rod. Celso Garcia Cid, 5600 – Terra Bonita, Londrina – PR, 86050-140</a></div>
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path
                     d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
@@ -1108,7 +1150,7 @@
             <a href="https://wa.me/554333251168" target="_blank" rel="noopener" class="unit-btn unit-btn-zap">Chamar no WhatsApp ↗</a>
             <a href="https://www.flipsnack.com/B69E695569B/carda-pio-shopping-online" target="_blank" rel="noopener" class="unit-btn unit-btn-cardapio">Ver Cardápio ↗</a>
             <div class="unit-btn-row">
-              <a href="https://www.google.com/maps/place/?q=place_id:ChIJ1-3Ha8lc65QRqB7Dh0HZ9mk" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Catua%C3%AD%20Shopping%2C%20Rod.%20Celso%20Garcia%20Cid%2C%205600%2C%20Terra%20Bonita%2C%20Londrina%2C%20PR%2C%2086050-140&amp;query_place_id=ChIJ1-3Ha8lc65QRqB7Dh0HZ9mk" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
               <a href="https://search.google.com/local/writereview?placeid=ChIJ1-3Ha8lc65QRqB7Dh0HZ9mk" target="_blank" rel="noopener" class="unit-btn">Avaliar no Google ↗</a>
             </div>
           </div>
@@ -1126,7 +1168,7 @@
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path d="M12 21C12 21 5 13.5 5 8a7 7 0 0 1 14 0c0 5.5-7 13-7 13z" />
                   <circle cx="12" cy="8" r="2.5" />
-                </svg></span><a class="unit-address" href="https://www.google.com/maps/place/?q=place_id:ChIJAQAAAGdD65QR-eStooLVuFE" target="_blank" rel="noopener">Av. Duque de Caxias, 2070 – Jardim Londrilar, Londrina – PR, 86010-190</a></div>
+                </svg></span><a class="unit-address" href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Av.%20Duque%20de%20Caxias%2C%202070%2C%20Jardim%20Londrilar%2C%20Londrina%2C%20PR%2C%2086010-190&amp;query_place_id=ChIJAQAAAGdD65QR-eStooLVuFE" target="_blank" rel="noopener">Av. Duque de Caxias, 2070 – Jardim Londrilar, Londrina – PR, 86010-190</a></div>
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path
                     d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
@@ -1146,7 +1188,7 @@
             <a href="https://wa.me/554333238942" target="_blank" rel="noopener" class="unit-btn unit-btn-zap">Chamar no WhatsApp ↗</a>
             <a href="https://www.flipsnack.com/B69E695569B/carda-pio-rua-online" target="_blank" rel="noopener" class="unit-btn unit-btn-cardapio">Ver Cardápio ↗</a>
             <div class="unit-btn-row">
-              <a href="https://www.google.com/maps/place/?q=place_id:ChIJAQAAAGdD65QR-eStooLVuFE" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Av.%20Duque%20de%20Caxias%2C%202070%2C%20Jardim%20Londrilar%2C%20Londrina%2C%20PR%2C%2086010-190&amp;query_place_id=ChIJAQAAAGdD65QR-eStooLVuFE" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
               <a href="https://search.google.com/local/writereview?placeid=ChIJAQAAAGdD65QR-eStooLVuFE" target="_blank" rel="noopener" class="unit-btn">Avaliar no Google ↗</a>
             </div>
           </div>
@@ -1164,7 +1206,7 @@
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path d="M12 21C12 21 5 13.5 5 8a7 7 0 0 1 14 0c0 5.5-7 13-7 13z" />
                   <circle cx="12" cy="8" r="2.5" />
-                </svg></span><a class="unit-address" href="https://www.google.com/maps/place/?q=place_id:ChIJ4d3Dx3xD65QRnD4TV4exsgQ" target="_blank" rel="noopener">Boulevard Shopping – Av. Theodoro Victorelli, 150 – Carlota, Londrina – PR, 86027-750</a></div>
+                </svg></span><a class="unit-address" href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Boulevard%20Shopping%2C%20Av.%20Theodoro%20Victorelli%2C%20150%2C%20Carlota%2C%20Londrina%2C%20PR%2C%2086027-750&amp;query_place_id=ChIJ4d3Dx3xD65QRnD4TV4exsgQ" target="_blank" rel="noopener">Boulevard Shopping – Av. Theodoro Victorelli, 150 – Carlota, Londrina – PR, 86027-750</a></div>
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path
                     d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
@@ -1184,7 +1226,7 @@
             <a href="https://wa.me/554333410804" target="_blank" rel="noopener" class="unit-btn unit-btn-zap">Chamar no WhatsApp ↗</a>
             <a href="https://www.flipsnack.com/B69E695569B/carda-pio-shopping-online" target="_blank" rel="noopener" class="unit-btn unit-btn-cardapio">Ver Cardápio ↗</a>
             <div class="unit-btn-row">
-              <a href="https://www.google.com/maps/place/?q=place_id:ChIJ4d3Dx3xD65QRnD4TV4exsgQ" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Boulevard%20Shopping%2C%20Av.%20Theodoro%20Victorelli%2C%20150%2C%20Carlota%2C%20Londrina%2C%20PR%2C%2086027-750&amp;query_place_id=ChIJ4d3Dx3xD65QRnD4TV4exsgQ" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
               <a href="https://search.google.com/local/writereview?placeid=ChIJ4d3Dx3xD65QRnD4TV4exsgQ" target="_blank" rel="noopener" class="unit-btn">Avaliar no Google ↗</a>
             </div>
           </div>
@@ -1202,7 +1244,7 @@
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path d="M12 21C12 21 5 13.5 5 8a7 7 0 0 1 14 0c0 5.5-7 13-7 13z" />
                   <circle cx="12" cy="8" r="2.5" />
-                </svg></span><a class="unit-address" href="https://www.google.com/maps/place/?q=place_id:ChIJF1xwJvVD65QRAXwntY35VAE" target="_blank" rel="noopener">Aurora Shopping – Av. Ayrton Senna da Silva, 400 – Palhano 1, Londrina – PR, 86050-460</a></div>
+                </svg></span><a class="unit-address" href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Aurora%20Shopping%2C%20Av.%20Ayrton%20Senna%20da%20Silva%2C%20400%2C%20Palhano%201%2C%20Londrina%2C%20PR%2C%2086050-460&amp;query_place_id=ChIJF1xwJvVD65QRAXwntY35VAE" target="_blank" rel="noopener">Aurora Shopping – Av. Ayrton Senna da Silva, 400 – Palhano 1, Londrina – PR, 86050-460</a></div>
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path
                     d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
@@ -1222,7 +1264,7 @@
             <a href="https://wa.me/554333369614" target="_blank" rel="noopener" class="unit-btn unit-btn-zap">Chamar no WhatsApp ↗</a>
             <a href="https://www.flipsnack.com/B69E695569B/carda-pio-shopping-online" target="_blank" rel="noopener" class="unit-btn unit-btn-cardapio">Ver Cardápio ↗</a>
             <div class="unit-btn-row">
-              <a href="https://www.google.com/maps/place/?q=place_id:ChIJF1xwJvVD65QRAXwntY35VAE" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Aurora%20Shopping%2C%20Av.%20Ayrton%20Senna%20da%20Silva%2C%20400%2C%20Palhano%201%2C%20Londrina%2C%20PR%2C%2086050-460&amp;query_place_id=ChIJF1xwJvVD65QRAXwntY35VAE" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
               <a href="https://search.google.com/local/writereview?placeid=ChIJF1xwJvVD65QRAXwntY35VAE" target="_blank" rel="noopener" class="unit-btn">Avaliar no Google ↗</a>
             </div>
           </div>
@@ -1240,7 +1282,7 @@
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path d="M12 21C12 21 5 13.5 5 8a7 7 0 0 1 14 0c0 5.5-7 13-7 13z" />
                   <circle cx="12" cy="8" r="2.5" />
-                </svg></span><a class="unit-address" href="https://www.google.com/maps/place/?q=place_id:ChIJASjm1bHl3JQR65lSO7m-ZjQ" target="_blank" rel="noopener">Shopping Estação – Av. Sete de Setembro, 2775 – Rebouças, Curitiba – PR</a></div>
+                </svg></span><a class="unit-address" href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Shopping%20Esta%C3%A7%C3%A3o%2C%20Av.%20Sete%20de%20Setembro%2C%202775%2C%20Rebou%C3%A7as%2C%20Curitiba%2C%20PR&amp;query_place_id=ChIJASjm1bHl3JQR65lSO7m-ZjQ" target="_blank" rel="noopener">Shopping Estação – Av. Sete de Setembro, 2775 – Rebouças, Curitiba – PR</a></div>
             <div class="unit-info-row"><span class="unit-icon"><svg viewBox="0 0 24 24">
                   <path
                     d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
@@ -1259,7 +1301,7 @@
           <div class="unit-actions">
             <a href="https://www.flipsnack.com/B69E695569B/carda-pio-estac-a-o-online" target="_blank" rel="noopener" class="unit-btn unit-btn-cardapio">Ver Cardápio ↗</a>
             <div class="unit-btn-row">
-              <a href="https://www.google.com/maps/place/?q=place_id:ChIJASjm1bHl3JQR65lSO7m-ZjQ" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Gelobel%2C%20Shopping%20Esta%C3%A7%C3%A3o%2C%20Av.%20Sete%20de%20Setembro%2C%202775%2C%20Rebou%C3%A7as%2C%20Curitiba%2C%20PR&amp;query_place_id=ChIJASjm1bHl3JQR65lSO7m-ZjQ" target="_blank" rel="noopener" class="unit-btn">Como chegar ↗</a>
               <a href="https://search.google.com/local/writereview?placeid=ChIJASjm1bHl3JQR65lSO7m-ZjQ" target="_blank" rel="noopener" class="unit-btn">Avaliar no Google ↗</a>
             </div>
           </div>
